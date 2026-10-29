@@ -1,0 +1,107 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="74",アルジェリア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/dz.m3u
+#EXTINF:-1 tvg-id="8",アンゴラ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ao.m3u
+#EXTINF:-1 tvg-id="258",ウガンダ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ug.m3u
+#EXTINF:-1 tvg-id="77",エジプト
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/eg.m3u
+#EXTINF:-1 tvg-id="85",エチオピア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/et.m3u
+#EXTINF:-1 tvg-id="79",エリトリア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/er.m3u
+#EXTINF:-1 tvg-id="52",カメルーン
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cm.m3u
+#EXTINF:-1 tvg-id="61",カーボベルデ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cv.m3u
+#EXTINF:-1 tvg-id="101",ガボン
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ga.m3u
+#EXTINF:-1 tvg-id="106",ガンビア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gm.m3u
+#EXTINF:-1 tvg-id="104",ガーナ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gh.m3u
+#EXTINF:-1 tvg-id="107",ギニア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gn.m3u
+#EXTINF:-1 tvg-id="138",ケニア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ke.m3u
+#EXTINF:-1 tvg-id="142",コモロ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/km.m3u
+#EXTINF:-1 tvg-id="46",コンゴ共和国(ブラザビル)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cg.m3u
+#EXTINF:-1 tvg-id="44",コンゴ民主共和国(キンシャサ)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cd.m3u
+#EXTINF:-1 tvg-id="50",コートジボワール
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ci.m3u
+#EXTINF:-1 tvg-id="239",サントメ・プリンシペ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/st.m3u
+#EXTINF:-1 tvg-id="307",ザンビア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/zm.m3u
+#EXTINF:-1 tvg-id="233",シエラレオネ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sl.m3u
+#EXTINF:-1 tvg-id="69",ジブチ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/dj.m3u
+#EXTINF:-1 tvg-id="308",ジンバブエ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/zw.m3u
+#EXTINF:-1 tvg-id="226",スーダン
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sd.m3u
+#EXTINF:-1 tvg-id="235",セネガル
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sn.m3u
+#EXTINF:-1 tvg-id="237",ソマリア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/so.m3u
+#EXTINF:-1 tvg-id="236",ソマリア(premiumfree)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/so_premiumfree.m3u
+#EXTINF:-1 tvg-id="256",タンザニア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tz.m3u
+#EXTINF:-1 tvg-id="243",チャド
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/td.m3u
+#EXTINF:-1 tvg-id="250",チュニジア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tn.m3u
+#EXTINF:-1 tvg-id="244",トーゴ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tg.m3u
+#EXTINF:-1 tvg-id="185",ナイジェリア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ng.m3u
+#EXTINF:-1 tvg-id="183",ナミビア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/na.m3u
+#EXTINF:-1 tvg-id="184",ニジェール
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ne.m3u
+#EXTINF:-1 tvg-id="23",ブルキナファソ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bf.m3u
+#EXTINF:-1 tvg-id="26",ブルンジ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bi.m3u
+#EXTINF:-1 tvg-id="27",ベナン
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bj.m3u
+#EXTINF:-1 tvg-id="36",ボツワナ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bw.m3u
+#EXTINF:-1 tvg-id="163",マダガスカル
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mg.m3u
+#EXTINF:-1 tvg-id="304",マヨット
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/yt.m3u
+#EXTINF:-1 tvg-id="175",マラウイ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mw.m3u
+#EXTINF:-1 tvg-id="165",マリ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ml.m3u
+#EXTINF:-1 tvg-id="182",モザンビーク
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mz.m3u
+#EXTINF:-1 tvg-id="159",モロッコ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ma.m3u
+#EXTINF:-1 tvg-id="173",モーリシャス
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mu.m3u
+#EXTINF:-1 tvg-id="170",モーリタニア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mr.m3u
+#EXTINF:-1 tvg-id="158",リビア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ly.m3u
+#EXTINF:-1 tvg-id="153",リベリア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lr.m3u
+#EXTINF:-1 tvg-id="224",ルワンダ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/rw.m3u
+#EXTINF:-1 tvg-id="45",中央アフリカ共和国
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cf.m3u
+#EXTINF:-1 tvg-id="306",南アフリカ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/za.m3u
+#EXTINF:-1 tvg-id="305",南アフリカ(freevisiontv)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/za_freevisiontv.m3u
+#EXTINF:-1 tvg-id="78",西サハラ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/eh.m3u
+#EXTINF:-1 tvg-id="109",赤道ギニア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gq.m3u

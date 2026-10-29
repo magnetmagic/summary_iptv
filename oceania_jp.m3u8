@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="14",オーストラリア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/au.m3u
+#EXTINF:-1 tvg-id="13",オーストラリア(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/au_samsung.m3u
+#EXTINF:-1 tvg-id="112",グアム
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gu.m3u
+#EXTINF:-1 tvg-id="301",サモア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ws.m3u
+#EXTINF:-1 tvg-id="193",ニュージーランド
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nz.m3u
+#EXTINF:-1 tvg-id="192",ニュージーランド(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nz_samsung.m3u
+#EXTINF:-1 tvg-id="199",パプアニューギニア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pg.m3u
+#EXTINF:-1 tvg-id="89",フィジー
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fj.m3u
+#EXTINF:-1 tvg-id="90",ミクロネシア連邦
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fm.m3u
+#EXTINF:-1 tvg-id="198",仏領ポリネシア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pf.m3u

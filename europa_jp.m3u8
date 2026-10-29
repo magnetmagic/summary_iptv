@@ -1,0 +1,211 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="130",アイスランド
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/is.m3u
+#EXTINF:-1 tvg-id="121",アイルランド
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ie.m3u
+#EXTINF:-1 tvg-id="120",アイルランド(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ie_samsung.m3u
+#EXTINF:-1 tvg-id="16",アゼルバイジャン
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+#EXTINF:-1 tvg-id="6",アルバニア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/al.m3u
+#EXTINF:-1 tvg-id="7",アルメニア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/am.m3u
+#EXTINF:-1 tvg-id="2",アンドラ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ad.m3u
+#EXTINF:-1 tvg-id="264",イギリス
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk.m3u
+#EXTINF:-1 tvg-id="259",イギリス(bbc)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk_bbc.m3u
+#EXTINF:-1 tvg-id="260",イギリス(pluto)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk_pluto.m3u
+#EXTINF:-1 tvg-id="261",イギリス(rakuten)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk_rakuten.m3u
+#EXTINF:-1 tvg-id="262",イギリス(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk_samsung.m3u
+#EXTINF:-1 tvg-id="263",イギリス(sportstribal)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk_sportstribal.m3u
+#EXTINF:-1 tvg-id="134",イタリア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it.m3u
+#EXTINF:-1 tvg-id="131",イタリア(pluto)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it_pluto.m3u
+#EXTINF:-1 tvg-id="132",イタリア(rakuten)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it_rakuten.m3u
+#EXTINF:-1 tvg-id="133",イタリア(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it_samsung.m3u
+#EXTINF:-1 tvg-id="257",ウクライナ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ua.m3u
+#EXTINF:-1 tvg-id="76",エストニア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ee.m3u
+#EXTINF:-1 tvg-id="188",オランダ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nl.m3u
+#EXTINF:-1 tvg-id="187",オランダ(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nl_samsung.m3u
+#EXTINF:-1 tvg-id="12",オーストリア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/at.m3u
+#EXTINF:-1 tvg-id="10",オーストリア(plutotv)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/at_plutotv.m3u
+#EXTINF:-1 tvg-id="11",オーストリア(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/at_samsung.m3u
+#EXTINF:-1 tvg-id="63",キプロス
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cy.m3u
+#EXTINF:-1 tvg-id="110",ギリシャ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gr.m3u
+#EXTINF:-1 tvg-id="116",クロアチア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hr.m3u
+#EXTINF:-1 tvg-id="302",コソボ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/xk.m3u
+#EXTINF:-1 tvg-id="234",サンマリノ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sm.m3u
+#EXTINF:-1 tvg-id="102",ジョージア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ge.m3u
+#EXTINF:-1 tvg-id="49",スイス
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ch.m3u
+#EXTINF:-1 tvg-id="47",スイス(pluto)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ch_pluto.m3u
+#EXTINF:-1 tvg-id="48",スイス(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ch_samsung.m3u
+#EXTINF:-1 tvg-id="228",スウェーデン
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/se.m3u
+#EXTINF:-1 tvg-id="227",スウェーデン(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/se_samsung.m3u
+#EXTINF:-1 tvg-id="84",スペイン
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es.m3u
+#EXTINF:-1 tvg-id="80",スペイン(pluto)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es_pluto.m3u
+#EXTINF:-1 tvg-id="81",スペイン(rakuten)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es_rakuten.m3u
+#EXTINF:-1 tvg-id="82",スペイン(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es_samsung.m3u
+#EXTINF:-1 tvg-id="83",スペイン(yowi)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es_yowi.m3u
+#EXTINF:-1 tvg-id="232",スロバキア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sk.m3u
+#EXTINF:-1 tvg-id="231",スロベニア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/si.m3u
+#EXTINF:-1 tvg-id="230",スロベニア(xploretv)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/si_xploretv.m3u
+#EXTINF:-1 tvg-id="212",セルビア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/rs.m3u
+#EXTINF:-1 tvg-id="64",チェコ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cz.m3u
+#EXTINF:-1 tvg-id="71",デンマーク
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/dk.m3u
+#EXTINF:-1 tvg-id="70",デンマーク(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/dk_samsung.m3u
+#EXTINF:-1 tvg-id="253",トルコ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u
+#EXTINF:-1 tvg-id="251",トルコ(gem)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr_gem.m3u
+#EXTINF:-1 tvg-id="252",トルコ(onetv)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr_onetv.m3u
+#EXTINF:-1 tvg-id="68",ドイツ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de.m3u
+#EXTINF:-1 tvg-id="65",ドイツ(pluto)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de_pluto.m3u
+#EXTINF:-1 tvg-id="66",ドイツ(rakuten)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de_rakuten.m3u
+#EXTINF:-1 tvg-id="67",ドイツ(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de_samsung.m3u
+#EXTINF:-1 tvg-id="190",ノルウェー
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/no.m3u
+#EXTINF:-1 tvg-id="189",ノルウェー(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/no_samsung.m3u
+#EXTINF:-1 tvg-id="118",ハンガリー
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hu.m3u
+#EXTINF:-1 tvg-id="296",バチカン市国
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/va.m3u
+#EXTINF:-1 tvg-id="88",フィンランド
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fi.m3u
+#EXTINF:-1 tvg-id="86",フィンランド(rakuten)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fi_rakuten.m3u
+#EXTINF:-1 tvg-id="87",フィンランド(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fi_samsung.m3u
+#EXTINF:-1 tvg-id="91",フェロー諸島
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fo.m3u
+#EXTINF:-1 tvg-id="100",フランス
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr.m3u
+#EXTINF:-1 tvg-id="92",フランス(bfm)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_bfm.m3u
+#EXTINF:-1 tvg-id="93",フランス(fashiontv)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_fashiontv.m3u
+#EXTINF:-1 tvg-id="94",フランス(groupecanalplus)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_groupecanalplus.m3u
+#EXTINF:-1 tvg-id="95",フランス(groupem6)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_groupem6.m3u
+#EXTINF:-1 tvg-id="96",フランス(persiana)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_persiana.m3u
+#EXTINF:-1 tvg-id="97",フランス(pluto)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_pluto.m3u
+#EXTINF:-1 tvg-id="98",フランス(rakuten)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u
+#EXTINF:-1 tvg-id="99",フランス(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_samsung.m3u
+#EXTINF:-1 tvg-id="24",ブルガリア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bg.m3u
+#EXTINF:-1 tvg-id="37",ベラルーシ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/by.m3u
+#EXTINF:-1 tvg-id="22",ベルギー
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/be.m3u
+#EXTINF:-1 tvg-id="21",ベルギー(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/be_samsung.m3u
+#EXTINF:-1 tvg-id="18",ボスニア・ヘルツェゴビナ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ba.m3u
+#EXTINF:-1 tvg-id="17",ボスニア・ヘルツェゴビナ(morescreens)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ba_morescreens.m3u
+#EXTINF:-1 tvg-id="208",ポルトガル
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pt.m3u
+#EXTINF:-1 tvg-id="207",ポルトガル(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pt_samsung.m3u
+#EXTINF:-1 tvg-id="204",ポーランド
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pl.m3u
+#EXTINF:-1 tvg-id="202",ポーランド(mediateka)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pl_mediateka.m3u
+#EXTINF:-1 tvg-id="203",ポーランド(rakuten)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pl_rakuten.m3u
+#EXTINF:-1 tvg-id="172",マルタ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mt.m3u
+#EXTINF:-1 tvg-id="171",マルタ(smashplus)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mt_smashplus.m3u
+#EXTINF:-1 tvg-id="160",モナコ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mc.m3u
+#EXTINF:-1 tvg-id="161",モルドバ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/md.m3u
+#EXTINF:-1 tvg-id="162",モンテネグロ
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/me.m3u
+#EXTINF:-1 tvg-id="157",ラトビア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lv.m3u
+#EXTINF:-1 tvg-id="154",リトアニア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lt.m3u
+#EXTINF:-1 tvg-id="151",リヒテンシュタイン
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/li.m3u
+#EXTINF:-1 tvg-id="156",ルクセンブルク
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lu.m3u
+#EXTINF:-1 tvg-id="155",ルクセンブルク(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lu_samsung.m3u
+#EXTINF:-1 tvg-id="211",ルーマニア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ro.m3u
+#EXTINF:-1 tvg-id="223",ロシア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
+#EXTINF:-1 tvg-id="213",ロシア(bonustv)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_bonustv.m3u
+#EXTINF:-1 tvg-id="214",ロシア(catcast)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_catcast.m3u
+#EXTINF:-1 tvg-id="215",ロシア(mylifeisgood)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_mylifeisgood.m3u
+#EXTINF:-1 tvg-id="216",ロシア(ntv)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_ntv.m3u
+#EXTINF:-1 tvg-id="217",ロシア(rt)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_rt.m3u
+#EXTINF:-1 tvg-id="218",ロシア(smotrim)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_smotrim.m3u
+#EXTINF:-1 tvg-id="219",ロシア(televizor24)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_televizor24.m3u
+#EXTINF:-1 tvg-id="220",ロシア(tvbricks)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_tvbricks.m3u
+#EXTINF:-1 tvg-id="221",ロシア(tvteleport)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_tvteleport.m3u
+#EXTINF:-1 tvg-id="222",ロシア(zabava)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_zabava.m3u
+#EXTINF:-1 tvg-id="164",北マケドニア
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mk.m3u

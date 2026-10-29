@@ -1,0 +1,111 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="3",United Arab Emirates
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ae.m3u
+#EXTINF:-1 tvg-id="4",Afghanistan
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/af.m3u
+#EXTINF:-1 tvg-id="20",Bangladesh
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bd.m3u
+#EXTINF:-1 tvg-id="25",Bahrain
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bh.m3u
+#EXTINF:-1 tvg-id="29",Brunei
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bn.m3u
+#EXTINF:-1 tvg-id="53",China(112114)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn_112114.m3u
+#EXTINF:-1 tvg-id="54",China(cctv)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn_cctv.m3u
+#EXTINF:-1 tvg-id="55",China(cgtn)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn_cgtn.m3u
+#EXTINF:-1 tvg-id="56",China(yeslivetv)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn_yeslivetv.m3u
+#EXTINF:-1 tvg-id="57",China
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
+#EXTINF:-1 tvg-id="114",Hong Kong
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hk.m3u
+#EXTINF:-1 tvg-id="119",Indonesia
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/id.m3u
+#EXTINF:-1 tvg-id="122",Israel
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/il.m3u
+#EXTINF:-1 tvg-id="123",India(samsung)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in_samsung.m3u
+#EXTINF:-1 tvg-id="124",India
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u
+#EXTINF:-1 tvg-id="125",Iraq
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/iq.m3u
+#EXTINF:-1 tvg-id="126",Iran(lenz)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ir_lenz.m3u
+#EXTINF:-1 tvg-id="127",Iran(telewebion)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ir_telewebion.m3u
+#EXTINF:-1 tvg-id="128",Iran(wnslive)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ir_wnslive.m3u
+#EXTINF:-1 tvg-id="129",Iran
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ir.m3u
+#EXTINF:-1 tvg-id="136",Jordan
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/jo.m3u
+#EXTINF:-1 tvg-id="137",Japan
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/jp.m3u
+#EXTINF:-1 tvg-id="139",Kyrgyzstan
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kg.m3u
+#EXTINF:-1 tvg-id="140",Cambodia(happywatch99)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kh_happywatch99.m3u
+#EXTINF:-1 tvg-id="141",Cambodia
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kh.m3u
+#EXTINF:-1 tvg-id="144",North Korea
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kp.m3u
+#EXTINF:-1 tvg-id="145",South Korea
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kr.m3u
+#EXTINF:-1 tvg-id="146",Kuwait
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kw.m3u
+#EXTINF:-1 tvg-id="147",Kazakhstan
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kz.m3u
+#EXTINF:-1 tvg-id="148",Laos
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/la.m3u
+#EXTINF:-1 tvg-id="149",Lebanon
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lb.m3u
+#EXTINF:-1 tvg-id="152",Sri Lanka
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lk.m3u
+#EXTINF:-1 tvg-id="166",Myanmar(ビルマ)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mm.m3u
+#EXTINF:-1 tvg-id="167",Mongolia
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mn.m3u
+#EXTINF:-1 tvg-id="168",Macau
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mo.m3u
+#EXTINF:-1 tvg-id="174",Maldives
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mv.m3u
+#EXTINF:-1 tvg-id="181",Malaysia
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/my.m3u
+#EXTINF:-1 tvg-id="191",Nepal
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/np.m3u
+#EXTINF:-1 tvg-id="194",Oman
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/om.m3u
+#EXTINF:-1 tvg-id="200",Philippines
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ph.m3u
+#EXTINF:-1 tvg-id="201",Pakistan
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pk.m3u
+#EXTINF:-1 tvg-id="206",Palestine
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ps.m3u
+#EXTINF:-1 tvg-id="210",Qatar
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/qa.m3u
+#EXTINF:-1 tvg-id="225",Saudi Arabia
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sa.m3u
+#EXTINF:-1 tvg-id="229",Singapore
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sg.m3u
+#EXTINF:-1 tvg-id="242",Syria
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sy.m3u
+#EXTINF:-1 tvg-id="245",Thailand(v2hcdn)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/th_v2hcdn.m3u
+#EXTINF:-1 tvg-id="246",Thailand
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/th.m3u
+#EXTINF:-1 tvg-id="247",Tajikistan
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tj.m3u
+#EXTINF:-1 tvg-id="248",Timor-Leste
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tl.m3u
+#EXTINF:-1 tvg-id="249",Turkmenistan
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tm.m3u
+#EXTINF:-1 tvg-id="255",Taiwan
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u
+#EXTINF:-1 tvg-id="295",Uzbekistan
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uz.m3u
+#EXTINF:-1 tvg-id="300",Vietnam
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/vn.m3u
+#EXTINF:-1 tvg-id="303",Yemen
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ye.m3u

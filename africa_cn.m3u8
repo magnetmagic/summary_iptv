@@ -1,0 +1,107 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="45",中非共和国
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cf.m3u
+#EXTINF:-1 tvg-id="258",乌干达
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ug.m3u
+#EXTINF:-1 tvg-id="243",乍得
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/td.m3u
+#EXTINF:-1 tvg-id="61",佛得角
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cv.m3u
+#EXTINF:-1 tvg-id="106",冈比亚
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gm.m3u
+#EXTINF:-1 tvg-id="107",几内亚
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gn.m3u
+#EXTINF:-1 tvg-id="46",刚果（布）(ブラザビル)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cg.m3u
+#EXTINF:-1 tvg-id="44",刚果（金）(キンシャサ)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cd.m3u
+#EXTINF:-1 tvg-id="158",利比亚
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ly.m3u
+#EXTINF:-1 tvg-id="153",利比里亚
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lr.m3u
+#EXTINF:-1 tvg-id="104",加纳
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gh.m3u
+#EXTINF:-1 tvg-id="101",加蓬
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ga.m3u
+#EXTINF:-1 tvg-id="306",南非
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/za.m3u
+#EXTINF:-1 tvg-id="305",南非(freevisiontv)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/za_freevisiontv.m3u
+#EXTINF:-1 tvg-id="36",博茨瓦纳
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bw.m3u
+#EXTINF:-1 tvg-id="224",卢旺达
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/rw.m3u
+#EXTINF:-1 tvg-id="79",厄立特里亚
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/er.m3u
+#EXTINF:-1 tvg-id="69",吉布提
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/dj.m3u
+#EXTINF:-1 tvg-id="52",喀麦隆
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cm.m3u
+#EXTINF:-1 tvg-id="239",圣多美和普林西比
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/st.m3u
+#EXTINF:-1 tvg-id="256",坦桑尼亚
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tz.m3u
+#EXTINF:-1 tvg-id="77",埃及
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/eg.m3u
+#EXTINF:-1 tvg-id="85",埃塞俄比亚
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/et.m3u
+#EXTINF:-1 tvg-id="235",塞内加尔
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sn.m3u
+#EXTINF:-1 tvg-id="233",塞拉利昂
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sl.m3u
+#EXTINF:-1 tvg-id="244",多哥
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tg.m3u
+#EXTINF:-1 tvg-id="8",安哥拉
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ao.m3u
+#EXTINF:-1 tvg-id="185",尼日利亚
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ng.m3u
+#EXTINF:-1 tvg-id="184",尼日尔
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ne.m3u
+#EXTINF:-1 tvg-id="23",布基纳法索
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bf.m3u
+#EXTINF:-1 tvg-id="26",布隆迪
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bi.m3u
+#EXTINF:-1 tvg-id="159",摩洛哥
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ma.m3u
+#EXTINF:-1 tvg-id="170",毛里塔尼亚
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mr.m3u
+#EXTINF:-1 tvg-id="173",毛里求斯
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mu.m3u
+#EXTINF:-1 tvg-id="308",津巴布韦
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/zw.m3u
+#EXTINF:-1 tvg-id="142",科摩罗
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/km.m3u
+#EXTINF:-1 tvg-id="50",科特迪瓦
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ci.m3u
+#EXTINF:-1 tvg-id="250",突尼斯
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tn.m3u
+#EXTINF:-1 tvg-id="237",索马里
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/so.m3u
+#EXTINF:-1 tvg-id="236",索马里(premiumfree)
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/so_premiumfree.m3u
+#EXTINF:-1 tvg-id="183",纳米比亚
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/na.m3u
+#EXTINF:-1 tvg-id="138",肯尼亚
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ke.m3u
+#EXTINF:-1 tvg-id="226",苏丹
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sd.m3u
+#EXTINF:-1 tvg-id="182",莫桑比克
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mz.m3u
+#EXTINF:-1 tvg-id="78",西撒哈拉
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/eh.m3u
+#EXTINF:-1 tvg-id="27",贝宁
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bj.m3u
+#EXTINF:-1 tvg-id="307",赞比亚
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/zm.m3u
+#EXTINF:-1 tvg-id="109",赤道几内亚
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gq.m3u
+#EXTINF:-1 tvg-id="74",阿尔及利亚
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/dz.m3u
+#EXTINF:-1 tvg-id="175",马拉维
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mw.m3u
+#EXTINF:-1 tvg-id="304",马约特
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/yt.m3u
+#EXTINF:-1 tvg-id="163",马达加斯加
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mg.m3u
+#EXTINF:-1 tvg-id="165",马里
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ml.m3u
